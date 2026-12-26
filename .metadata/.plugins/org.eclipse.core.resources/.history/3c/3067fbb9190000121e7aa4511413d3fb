@@ -1,0 +1,10 @@
+package org.JDBC.del;
+
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+@ComponentScan(basePackages ={org.JDBC.del})
+public class DBconfigdel {
+
+}

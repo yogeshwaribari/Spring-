@@ -1,0 +1,15 @@
+package org.springcore;
+
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class Product3main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ClassPathXmlApplicationContext  c= new ClassPathXmlApplicationContext("testdata.xml");
+		Product3 p=(Product3)c.getBean("p");
+		p.display();
+
+	}
+
+}

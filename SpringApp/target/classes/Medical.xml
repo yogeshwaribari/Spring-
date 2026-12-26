@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN 2.0//EN"
+			"https://www.springframework.org/dtd/spring-beans-2.0.dtd">
+
+			<beans>
+			<bean id='p' class="org.Medicaltest.Patient">
+			<constructor-arg type="int" value="301" index="0"/>
+			<constructor-arg type="java.lang.String" value="Priya Deshmukh" index="1"/>
+			<constructor-arg type="int" value="28" index="2"/>
+			<constructor-arg type="java.lang.String" value="B+" index="3"/>
+			<constructor-arg type="java.lang.String" value="9876543210" index="4"/>
+						
+			</bean>
+			
+			<bean id='l' class="org.Medicaltest.Laboratory">
+				<constructor-arg type="int" value="701" index="0"/>
+				<constructor-arg type="java.lang.String" value="City Diagnostic Center" index="1"/>
+				<constructor-arg type="java.lang.String" value="Pune" index="2"/>
+				<constructor-arg type="java.lang.String" value="02012345678" index="3"/>
+				</bean>
+				
+				<bean id='mt' class="org.Medicaltest.MedicalTest">
+				<constructor-arg type="int" value="9001" index="0"/>
+				<constructor-arg type="java.lang.String" value=" Complete Blood Count (CBC)" index="1"/>
+				<constructor-arg type="java.lang.String" value="09-12-2026" index="2"/>
+				<constructor-arg type="double" value="600.0" index="3"/>
+				<constructor-arg   index="4" ref='p'/>
+				<constructor-arg   index="5" ref='l'/>
+				
+				
+				</bean>
+					
+			</beans>

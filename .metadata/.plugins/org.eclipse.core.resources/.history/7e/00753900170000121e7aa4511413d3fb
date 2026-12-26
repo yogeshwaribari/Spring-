@@ -1,0 +1,35 @@
+package org.JDBC.obj;
+
+import java.util.Scanner;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+import org.springframework.jdbc.core.JdbcTemplate;
+
+public class insertAnno {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner xyz=new Scanner(System.in);
+
+		AnnotationConfigApplicationContext anno=new AnnotationConfigApplicationContext(DBconfig.class);
+		JdbcTemplate temp=(JdbcTemplate)anno.getBean("template");
+		System.out.println("Enter name and salary");
+		String name=xyz.next();
+		int sal=xyz.nextInt();
+		Employee e=new Employee();
+		e.setName(name);
+		e.setSal(sal);
+		
+	int val=temp.update("insert into jdbc values('0',?,?)" ,e);
+	if(val>0)
+	{
+		System.out.println("record save");
+	}
+	else
+	{
+		System.out.println("record not save");
+	}
+		
+	}
+
+}

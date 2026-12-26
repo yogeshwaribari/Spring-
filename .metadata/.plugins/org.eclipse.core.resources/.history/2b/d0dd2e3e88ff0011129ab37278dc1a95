@@ -1,0 +1,17 @@
+package org.configfile;
+package org.JDBC.obj;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.jdbc.datasource.DriverManagerDataSource;
+
+@Configuration
+@ComponentScan{org.JDBC.obj}
+public class DBconfig {
+	@Bean(name="dataSource")
+	public DriverManagerDataSource getdata()
+	{
+		
+	}
+
+}

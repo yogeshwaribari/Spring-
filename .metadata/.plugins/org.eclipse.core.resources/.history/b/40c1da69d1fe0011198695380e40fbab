@@ -1,0 +1,36 @@
+/*Q2. Create Multiple Threads Using Runnable
+Create a class StudentTask that implements the Runnable interface.
+Requirements:
+Create three different Runnable objects.
+First task displays student details.
+Second task calculates the total marks of five subjects.
+Third task calculates the percentage.
+Execute all three tasks using separate Thread objects.
+Display the name of each executing thread.
+Concepts: Runnable interface, Thread constructor, dynamic polymorphism.
+*/
+
+package multithreading;
+class StudentTask implements Runnable
+{
+
+	int task;
+	
+	public StudentTask(int task) {
+		this.task=task;
+	}
+	@Override
+	public void run() {
+		System.out.println("Thread Name :"+Thread.currentThread().getName());
+		
+		if(task==1)
+		{
+			Syst
+		}
+		
+	}
+	
+}
+public class Q2StudentTask {
+
+}

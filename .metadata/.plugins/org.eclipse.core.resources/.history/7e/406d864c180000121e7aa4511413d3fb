@@ -1,0 +1,9 @@
+package org.JDBC.obj;
+
+public class DeleteData {
+
+	public static void main(String[] args) {
+	
+	}
+
+}

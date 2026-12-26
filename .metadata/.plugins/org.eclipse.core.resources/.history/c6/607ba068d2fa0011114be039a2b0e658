@@ -1,0 +1,10 @@
+package BasicCollection;
+
+public class SumAvg {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

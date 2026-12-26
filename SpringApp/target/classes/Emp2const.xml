@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN 2.0//EN"
+			"https://www.springframework.org/dtd/spring-beans-2.0.dtd">
+			
+			<beans>
+	<bean id='emp' class="org.constructorinj.Employee2">
+	<constructor-arg type="int" value="501" index="0"/>
+	<constructor-arg type="java.lang.String" value="Amit Patil" index="1"/>
+	<constructor-arg type="java.lang.String" value="Development" index="2"/>
+	<constructor-arg type="double" value="50000.0" index="3"/>
+	<constructor-arg type="java.lang.String" value="Tech Solutions Pvt Ltd
+	" index="4"/>
+	<constructor-arg type="double" value="10" index="5"/>
+	<constructor-arg type="double" value="10" index="6"/>
+	<constructor-arg type="boolean" value="true" index="7"/>
+	</bean>
+	</beans>

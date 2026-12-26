@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN 2.0//EN"
+			"https://www.springframework.org/dtd/spring-beans-2.0.dtd">
+
+			<beans>
+			<bean id="b" class="org.ATMcash.BankAccout">
+			<constructor-arg type="int" value="12345" index="0"/>
+			<constructor-arg type="java.lang.String" value="Ram" index="1"/>
+			<constructor-arg type="double" value="15000" index="2"/>
+			</bean>
+			
+			<bean id='A' class="org.ATMcash.ATM">
+			<constructor-arg index="0" ref='b'/>
+			
+			</bean>
+			
+			
+			</beans>
