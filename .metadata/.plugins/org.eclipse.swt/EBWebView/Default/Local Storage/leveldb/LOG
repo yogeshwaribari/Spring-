@@ -1,5 +1,7 @@
-2026/12/25-12:00:28.720 25bc Recovering log #231
-2026/12/25-12:00:28.721 25bc Level-0 table #233: started
-2026/12/25-12:00:28.722 25bc Level-0 table #233: 0 bytes OK
-2026/12/25-12:00:29.941 25bc Delete type=0 #231
-2026/12/25-12:00:29.941 25bc Delete type=3 #230
+2026/12/29-13:58:18.369 9c4 Recovering log #237
+2026/12/29-13:58:18.370 9c4 Level-0 table #239: started
+2026/12/29-13:58:18.372 9c4 Level-0 table #239: 0 bytes OK
+2026/12/29-13:58:18.374 9c4 Recovering log #240
+2026/12/29-13:58:18.819 9c4 Delete type=0 #237
+2026/12/29-13:58:18.819 9c4 Delete type=0 #240
+2026/12/29-13:58:18.819 9c4 Delete type=3 #235

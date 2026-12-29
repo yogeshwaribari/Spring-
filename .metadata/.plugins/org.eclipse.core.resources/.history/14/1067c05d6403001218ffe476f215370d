@@ -1,0 +1,40 @@
+package org.productsys;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+@Component("car")
+public class Car {
+	
+	private String model;
+	private String cname;
+	private int year;
+	public String getModel() {
+		return model;
+	}
+	@Value("Swift")
+	public void setModel(String model) {
+		this.model = model;
+	}
+	public String getCname() {
+		return cname;
+	}
+	@Value("Maruti Suzuki")
+	public void setCname(String cname) {
+		this.cname = cname;
+	}
+	public int getYear() {
+		return year;
+	}
+	@Value("2026")
+	public void setYear(int year) {
+		this.year = year;
+	}
+	
+	
+	/*
+	car model, company name, and
+	manufacturing year.
+	
+	*/
+
+}
