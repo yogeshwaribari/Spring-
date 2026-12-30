@@ -39,4 +39,5 @@
     <fullyQualifiedTypeName name="org.productsys.Engine"/>
     <fullyQualifiedTypeName name="org.springframework.beans.factory.annotation.Autowired"/>
     <fullyQualifiedTypeName name="org.repositry.Studentrepo"/>
+    <fullyQualifiedTypeName name="org.Annovalue.Employee"/>
 </qualifiedTypeNameHistroy>

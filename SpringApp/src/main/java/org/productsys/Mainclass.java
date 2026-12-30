@@ -1,5 +1,4 @@
 package org.productsys;
-
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
 public class Mainclass {
@@ -11,5 +10,4 @@ public class Mainclass {
 		c.cardisplay();
 		a.close();
 	}
-
 }
