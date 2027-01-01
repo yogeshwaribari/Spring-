@@ -752,3 +752,143 @@
 2026-12-30 08:11:22.583: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-30 08:11:22.583: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-30 11:17:33.816: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:02:37.178: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:02:37.178: [INFO] Profiles total count: 1
+2027-01-01 04:02:37.178: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:02:37.178: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:02:37.178: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:02:37.178: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:02:37.178: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:02:37.178: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:02:37.178: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:02:46.102: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:04:42.053: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:04:42.053: [INFO] Profiles total count: 1
+2027-01-01 04:04:42.053: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:04:42.053: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:04:42.053: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:04:42.053: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:04:42.053: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:04:42.053: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:04:42.053: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:06:50.000: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:09:51.612: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:09:51.612: [INFO] Profiles total count: 1
+2027-01-01 04:09:51.612: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:09:51.612: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:09:51.612: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:09:51.612: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:09:51.612: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:09:51.612: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:09:51.612: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:12:27.753: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:13:00.356: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:13:00.356: [INFO] Profiles total count: 1
+2027-01-01 04:13:00.356: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:13:00.356: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:13:00.356: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:13:00.356: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:13:00.356: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:13:00.356: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:13:00.356: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:13:02.977: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:15:54.157: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:15:54.157: [INFO] Profiles total count: 1
+2027-01-01 04:15:54.157: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:15:54.157: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:15:54.157: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:15:54.157: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:15:54.157: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:15:54.157: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:15:54.157: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:16:00.512: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:16:12.848: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:16:12.848: [INFO] Profiles total count: 1
+2027-01-01 04:16:12.848: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:16:12.848: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:16:12.848: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:16:12.848: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:16:12.848: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:16:12.848: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:16:12.848: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:16:16.454: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:16:24.410: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:16:24.410: [INFO] Profiles total count: 1
+2027-01-01 04:16:24.410: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:16:24.410: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:16:24.410: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:16:24.410: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:16:24.410: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:16:24.410: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:16:24.410: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:16:29.470: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:24:45.418: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:24:45.418: [INFO] Profiles total count: 1
+2027-01-01 04:24:45.418: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:24:45.418: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:24:45.418: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:24:45.418: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:24:45.418: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:24:45.418: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:24:45.418: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:25:03.338: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:25:13.627: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:25:13.627: [INFO] Profiles total count: 1
+2027-01-01 04:25:13.627: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:25:13.627: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:25:13.627: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:25:13.627: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:25:13.627: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:25:13.627: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:25:13.627: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:26:11.898: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:26:32.514: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:26:32.514: [INFO] Profiles total count: 1
+2027-01-01 04:26:32.514: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:26:32.514: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:26:32.514: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:26:32.514: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:26:32.514: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:26:32.514: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:26:32.514: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:26:58.405: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:52:14.052: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:52:14.052: [INFO] Profiles total count: 1
+2027-01-01 04:52:14.052: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:52:14.052: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:52:14.052: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:52:14.052: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:52:14.052: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:52:14.052: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:52:14.052: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:58:40.450: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 04:59:58.012: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:59:58.012: [INFO] Profiles total count: 1
+2027-01-01 04:59:58.012: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:59:58.012: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 04:59:58.012: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 04:59:58.012: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 04:59:58.012: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 04:59:58.012: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 04:59:58.012: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 05:08:08.714: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 05:13:24.886: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 05:13:24.886: [INFO] Profiles total count: 1
+2027-01-01 05:13:24.886: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 05:13:24.886: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 05:13:24.886: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 05:13:24.886: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 05:13:24.886: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 05:13:24.886: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 05:13:24.886: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 05:29:27.793: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 05:30:23.092: [INFO] CurrentProfilePath: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 05:30:23.092: [INFO] Profiles total count: 1
+2027-01-01 05:30:23.092: [INFO] Profile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 05:30:23.092: [INFO] LastUsedProfileDir: G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2027-01-01 05:30:23.093: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=G:\giri program\Spring\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-25T05:23:38.609Z
+2027-01-01 05:30:23.093: [INFO] OnDoneLoading sync enabled: 0
+2027-01-01 05:30:23.093: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2027-01-01 05:30:23.093: [INFO] BookmarksLoadDropped droppedNodes=0
+2027-01-01 05:30:23.093: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2027-01-01 06:50:41.102: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

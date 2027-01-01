@@ -6,7 +6,7 @@ import org.model.Student;
 import org.repositry.Studentrepo;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-@Service("studser")
+@Service("studService")
 public class StudentServiceImp implements Studentservice{
 
 	@Autowired

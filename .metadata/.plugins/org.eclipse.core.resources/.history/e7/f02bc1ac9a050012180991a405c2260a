@@ -1,0 +1,49 @@
+package org.repositry;
+
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+import java.util.List;
+
+import org.model.Student;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.jdbc.core.PreparedStatementSetter;
+import org.springframework.stereotype.Repository;
+@Repository("studRepo")
+public class StudentrepoImp implements Studentrepo {
+
+	@Autowired
+	JdbcTemplate template;
+	@Override
+	public boolean addstudent(Student model) {
+		
+		int value=template.update("insert into student values('0',?,?)",
+				(PreparedStatement ps) ->{
+						ps.setString(1, model.getName());
+						ps.setInt(2, model.getPer());
+					});
+		return value>0?true:false;
+	}
+
+	@Override
+	public List<Student> getAllstudent() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public boolean delstudent(int id) {
+		int value=template.update("delete from student where id=?",
+			(PreparedStatement ps) -> {
+						ps.setInt(1, id);
+					});
+		return value>0?true:false;
+	}
+
+	@Override
+	public Student updatestudent(Student model) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

@@ -26,7 +26,7 @@ public class Student {
 	public Student() {
 		// TODO Auto-generated constructor stub
 	}
-	Student(int id,String name,int per)
+	public Student(int id,String name,int per)
 	{
 		this.id=id;
 		this.name=name;
